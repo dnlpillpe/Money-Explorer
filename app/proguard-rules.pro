@@ -1,0 +1,2 @@
+-keep class com.kidslab.moneyexplorer.data.local.** { *; }
+-dontwarn org.jetbrains.annotations.**
